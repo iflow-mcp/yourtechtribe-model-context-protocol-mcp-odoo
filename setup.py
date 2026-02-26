@@ -4,9 +4,9 @@ with open("README.md", "r", encoding="utf-8") as fh:
     long_description = fh.read()
 
 setup(
-    name="mcp-odoo",
+    name="iflow-mcp_yourtechtribe-mcp-odoo",
     version="0.1.0",
-    author="Albert Gil López",
+    author="yourtechtribe",
     author_email="albert.gil@yourtechtribe.com",
     description="Model Context Protocol server for Odoo integration",
     long_description=long_description,
@@ -33,4 +33,4 @@ setup(
             "mcp-odoo=mcp_odoo_public.__main__:main",
         ],
     },
-) 
+)
